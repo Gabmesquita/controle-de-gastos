@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Controle de Gastos</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <h1>Controle de Gastos</h1>
+
+    <input type="number" id="valor" placeholder="Digite o valor">
+
+    <select id="categoria">
+      <option value="alimentacao">Alimentação</option>
+      <option value="transporte">Transporte</option>
+      <option value="lazer">Lazer</option>
+      <option value="outros">Outros</option>
+    </select>
+
+    <button id="adicionar">Adicionar</button>
+
+    <div class="resultado">
+      <p id="alimentacao">Alimentação: R$ 0,00</p>
+      <p id="transporte">Transporte: R$ 0,00</p>
+      <p id="lazer">Lazer: R$ 0,00</p>
+      <p id="outros">Outros: R$ 0,00</p>
+
+      <h2 id="total">Total: R$ 0,00</h2>
+    </div>
+
+  </div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
